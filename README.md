@@ -23,6 +23,7 @@ notebooks/
   02-fruits-ripeness-data.ipynb      # 02: исследование и подготовка данных
   03-fruits-ripeness-baseline.ipynb  # 03: baseline (MobileNetV2, 3 класса)
   04-fruits-ripeness-experiments.ipynb # 04: эксперименты H1–H6 и выбор варианта
+android/                             # 05: Android-приложение, модель TFLite, скрипты
 ```
 
 Ноутбуки содержат результаты выполнения (outputs). Интерактивные версии на Kaggle:
@@ -57,6 +58,35 @@ sparse categorical crossentropy, обучение головы 8 эпох (Early
 
 **Выбран H1** (fine-tune верхних 30 слоёв MobileNetV2, lr 1e-5, 5 эпох): исправил единственную ошибку baseline (unripe→overripe, тёмно-зелёное авокадо) без новых ошибок. Итоговая модель `final_model.keras` + `predict.py` + `experiments.csv` — в outputs ноутбука 04 на Kaggle; предсказания воспроизводятся при повторной загрузке.
 
+## Мобильное приложение (этап 05)
+
+Android-приложение «Спелость авокадо» — в папке [`android/`](android/).
+Определяет стадию зрелости по фото, работает офлайн: фото не покидает устройство.
+
+- Kotlin + Jetpack Compose (Material 3), CameraX (съёмка) и Android Photo Picker
+  (галерея), инференс — TensorFlow Lite.
+- Модель: MobileNetV2 (fine-tune H1 из ноутбука 04), экспорт в TFLite float16;
+  вход 224×224 RGB, нормализация 1/255 внутри графа, выход — вероятности
+  `unripe/ripe/overripe`.
+- Готовые APK: [`android/dist/avocado-ripeness-1.1.apk`](android/dist/avocado-ripeness-1.1.apk)
+  (release, ARM) и debug-вариант; инструкция — [`android/dist/INSTALL.txt`](android/dist/INSTALL.txt).
+- Сборка: `cd android && ./gradlew assembleDebug`. Подробности — в
+  [`android/README.md`](android/README.md).
+- Обучение и экспорт модели воспроизводятся скриптами [`android/ml/`](android/ml/):
+  `download_dataset.py`, `train_model.py`, `evaluate_tflite.py`, `predict.py`.
+
+### Результаты модели в приложении
+
+| Проверка | Изображений | Accuracy | Macro-F1 |
+|---|---|---|---|
+| Validation, замороженная база | 459 | 0.998 | 0.998 |
+| Validation, после fine-tune (H1) | 459 | 1.000 | 1.000 |
+| Официальный Test | 1017 | 1.000 | 1.000 |
+| Test через TFLite (препроцессинг как в приложении) | 1017 | 1.000 | 1.000 |
+
+Совпадение предсказаний TFLite и Keras — 100 %. Отчёты: `android/ml/metrics.json`,
+`android/ml/tflite_test_metrics.json`.
+
 ## Deliverables
 
 Все итоговые файлы проекта лежат в папке [`deliverables/`](deliverables/):
@@ -80,8 +110,8 @@ sparse categorical crossentropy, обучение головы 8 эпох (Early
 - [x] 02. Исследование и подготовка данных
 - [x] 03. Baseline
 - [x] 04. Эксперименты и гипотезы
-- [ ] 05. Локальное приложение
-- [ ] 06. Финальная проверка на тесте
+- [x] 05. Локальное приложение — Android-приложение в [`android/`](android/)
+- [x] 06. Финальная проверка на тесте — 1017/1017 (accuracy 1.000, macro-F1 1.000)
 
 ## Источники
 

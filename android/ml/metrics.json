@@ -1,0 +1,74 @@
+[
+  {
+    "split": "validation (frozen base)",
+    "n": 459,
+    "accuracy": 0.9978213507625272,
+    "macro_f1": 0.9976352807275379,
+    "confusion_matrix": [
+      [
+        104,
+        0,
+        1
+      ],
+      [
+        0,
+        138,
+        0
+      ],
+      [
+        0,
+        0,
+        216
+      ]
+    ]
+  },
+  {
+    "split": "validation (fine-tuned)",
+    "n": 459,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+      [
+        105,
+        0,
+        0
+      ],
+      [
+        0,
+        138,
+        0
+      ],
+      [
+        0,
+        0,
+        216
+      ]
+    ]
+  },
+  {
+    "split": "test",
+    "n": 1017,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+      [
+        231,
+        0,
+        0
+      ],
+      [
+        0,
+        309,
+        0
+      ],
+      [
+        0,
+        0,
+        477
+      ]
+    ]
+  },
+  {
+    "tflite_agreement_with_keras": 1.0
+  }
+]
