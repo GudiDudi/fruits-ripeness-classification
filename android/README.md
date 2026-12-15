@@ -60,7 +60,8 @@ ml/                            скрипты обучения и экспорт
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
-Готовые APK лежат в [`dist/`](dist):
+Готовые APK — в [релизе v1.1](https://github.com/GudiDudi/fruits-ripeness-classification/releases/tag/v1.1)
+и в папке [`dist/`](dist):
 
 | Файл | Размер | Что внутри |
 |---|---|---|

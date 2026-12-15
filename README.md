@@ -68,8 +68,9 @@ Android-приложение «Спелость авокадо» — в папк
 - Модель: MobileNetV2 (fine-tune H1 из ноутбука 04), экспорт в TFLite float16;
   вход 224×224 RGB, нормализация 1/255 внутри графа, выход — вероятности
   `unripe/ripe/overripe`.
-- Готовые APK: [`android/dist/avocado-ripeness-1.1.apk`](android/dist/avocado-ripeness-1.1.apk)
-  (release, ARM) и debug-вариант; инструкция — [`android/dist/INSTALL.txt`](android/dist/INSTALL.txt).
+- Готовые APK: [релиз v1.1](https://github.com/GudiDudi/fruits-ripeness-classification/releases/tag/v1.1)
+  (release, ARM) — или файлы в [`android/dist/`](android/dist) для debug-варианта;
+  инструкция — [`android/dist/INSTALL.txt`](android/dist/INSTALL.txt).
 - Сборка: `cd android && ./gradlew assembleDebug`. Подробности — в
   [`android/README.md`](android/README.md).
 - Обучение и экспорт модели воспроизводятся скриптами [`android/ml/`](android/ml/):
