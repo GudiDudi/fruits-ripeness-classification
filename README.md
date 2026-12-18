@@ -23,13 +23,17 @@ notebooks/
   02-fruits-ripeness-data.ipynb      # 02: исследование и подготовка данных
   03-fruits-ripeness-baseline.ipynb  # 03: baseline (MobileNetV2, 3 класса)
   04-fruits-ripeness-experiments.ipynb # 04: эксперименты H1–H6 и выбор варианта
+  05-fruits-ripeness-field-test.ipynb  # 05: проверка модели на внешних фотографиях
 android/                             # 05: Android-приложение, модель TFLite, скрипты
+external_test/                       # 05: внешние фото, разметка, дообучение, результаты
+deliverables/                        # итоговые файлы для сдачи (01–05, writeup)
 ```
 
 Ноутбуки содержат результаты выполнения (outputs). Интерактивные версии на Kaggle:
 - [02. Исследование данных](https://www.kaggle.com/code/gusidusi/fruits-ripeness-02-data-investigation)
 - [03. Baseline](https://www.kaggle.com/code/gusidusi/fruits-ripeness-03-baseline)
 - [04. Эксперименты](https://www.kaggle.com/code/gusidusi/fruits-ripeness-04-experiments)
+- [05. Внешняя проверка](https://www.kaggle.com/code/gusidusi/fruits-ripeness-05-field-test)
 
 ## Результаты baseline (ноутбук 03)
 
@@ -68,7 +72,7 @@ Android-приложение «Спелость авокадо» — в папк
 - Модель: MobileNetV2 (fine-tune H1 из ноутбука 04), экспорт в TFLite float16;
   вход 224×224 RGB, нормализация 1/255 внутри графа, выход — вероятности
   `unripe/ripe/overripe`.
-- Готовые APK: [релиз v1.1](https://github.com/GudiDudi/fruits-ripeness-classification/releases/tag/v1.1)
+- Готовые APK: [релиз v1.2](https://github.com/GudiDudi/fruits-ripeness-classification/releases/tag/v1.2)
   (release, ARM) — или файлы в [`android/dist/`](android/dist) для debug-варианта;
   инструкция — [`android/dist/INSTALL.txt`](android/dist/INSTALL.txt).
 - Сборка: `cd android && ./gradlew assembleDebug`. Подробности — в
@@ -116,6 +120,7 @@ Android-приложение «Спелость авокадо» — в папк
 | `deliverables/02.ipynb` | Исследование данных (с результатами выполнения) |
 | `deliverables/03.ipynb` | Baseline MobileNetV2 (с результатами выполнения) |
 | `deliverables/04.ipynb` | Эксперименты H1–H6 и выбор итогового варианта (с результатами) |
+| `deliverables/05.ipynb` | Проверка модели на внешних фотографиях (полевой тест) |
 | `deliverables/writeup_draft.md` | Отчёт по проекту: данные, модель, эксперименты, результаты |
 
 ## Как запустить
