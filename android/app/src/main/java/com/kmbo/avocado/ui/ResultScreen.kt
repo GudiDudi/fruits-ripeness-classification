@@ -224,7 +224,7 @@ private fun NotAvocadoContent(avocadoProbability: Float, elapsedMs: Long) {
                     color = MaterialTheme.colorScheme.error,
                 )
                 Text(
-                    "Нейросеть не нашла авокадо на фото",
+                    "Модель не нашла авокадо на фото",
                     style = MaterialTheme.typography.bodyMedium,
                     color = Muted,
                 )

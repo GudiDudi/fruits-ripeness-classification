@@ -211,7 +211,7 @@ def render_home():
     ty = text_block(d, inner_x, ty, note, font(10.5), MUTED, inner_w)
     ty += 16
     y = ty + 22
-    y = text_block(d, PAD, y, "Работает офлайн: фото не покидает устройство. Сначала нейросеть проверяет, что на фото именно авокадо, затем определяет стадию зрелости. Точность на тестовой выборке Fruits-360 — 100% (1017 фото).",
+    y = text_block(d, PAD, y, "Работает офлайн: фото не покидает устройство. Сначала модель проверяет, что на фото именно авокадо, затем определяет стадию зрелости. Точность на тестовой выборке Fruits-360 — 100% (1017 фото).",
                    font(11), MUTED, W - 2 * PAD)
     y += 20
     return img.crop((0, 0, W, y))
@@ -344,7 +344,7 @@ def render_not_avocado(photo_path: str, avocado_p: float, elapsed_s: float):
     d.line([(ix + 29, ty + 27), (ix + 38, ty + 36)], fill=ERROR, width=3)
     d.line([(ix + 12, ty + 38), (ix + 38, ty + 12)], fill=ERROR, width=2)
     d.text((ix + 62, ty + 2), "Похоже, это не авокадо", font=font(19, True), fill=ERROR)
-    d.text((ix + 62, ty + 30), "Нейросеть не нашла авокадо на фото", font=font(12.5), fill=MUTED)
+    d.text((ix + 62, ty + 30), "Модель не нашла авокадо на фото", font=font(12.5), fill=MUTED)
     ty += 66
     # warning block
     rrect(d, [ix, ty, ix + iw, ty + warn_h], 16, "#FFF3D6")

@@ -26,7 +26,7 @@ notebooks/
   05-fruits-ripeness-field-test.ipynb  # 05: проверка модели на внешних фотографиях
 android/                             # 05: Android-приложение, модель TFLite, скрипты
 external_test/                       # 05: внешние фото, разметка, дообучение, результаты
-deliverables/                        # итоговые файлы для сдачи (01–05, writeup)
+deliverables/                        # итоговые файлы проекта (01–05, writeup)
 ```
 
 Ноутбуки содержат результаты выполнения (outputs). Интерактивные версии на Kaggle:
