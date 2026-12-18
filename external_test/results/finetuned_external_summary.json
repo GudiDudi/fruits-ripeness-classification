@@ -1,0 +1,29 @@
+{
+  "trained_on": "all 64 unambiguous external photos (reviewed_labels.json)",
+  "epochs_run": 10,
+  "train_accuracy": 0.7812,
+  "train_macro_f1": 0.6471,
+  "confusion_matrix": [
+    [
+      34,
+      5,
+      1
+    ],
+    [
+      2,
+      14,
+      2
+    ],
+    [
+      0,
+      4,
+      2
+    ]
+  ],
+  "class_counts": {
+    "1": 18,
+    "2": 6,
+    "0": 40
+  },
+  "note": "оценка на обучающих фото, не на отложенных; честная оценка — в finetune_cv.json (5-fold CV 0.500 -> 0.609)"
+}

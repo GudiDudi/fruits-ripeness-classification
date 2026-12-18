@@ -1,0 +1,506 @@
+[
+ {
+  "file": "00_ripe.jpg",
+  "title": "File:Avocado Hass - single and halved.jpg",
+  "expected": "ripe",
+  "note": "Hass, classic dark ripe",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20Hass%20-%20single%20and%20halved.jpg?width=800"
+ },
+ {
+  "file": "01_ripe.jpg",
+  "title": "File:Avocado - single and halved.jpg",
+  "expected": "ripe",
+  "note": "halved + whole",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20-%20single%20and%20halved.jpg?width=800"
+ },
+ {
+  "file": "02_ripe.jpg",
+  "title": "File:Avocado with cross section edit.jpg",
+  "expected": "ripe",
+  "note": "cut avocado, ripe flesh",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20with%20cross%20section%20edit.jpg?width=800"
+ },
+ {
+  "file": "03_ripe.jpg",
+  "title": "File:Hass avocado -white background.jpg",
+  "expected": "ripe",
+  "note": "Hass ripe on white bg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hass%20avocado%20-white%20background.jpg?width=800"
+ },
+ {
+  "file": "04_ripe.jpg",
+  "title": "File:Hass avocados Tauranga 20230621 150232.jpg",
+  "expected": "ripe",
+  "note": "Hass batch",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hass%20avocados%20Tauranga%2020230621%20150232.jpg?width=800"
+ },
+ {
+  "file": "05_ripe.jpg",
+  "title": "File:Hass Avocado (12164240233).jpg",
+  "expected": "ripe",
+  "note": "Hass",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hass%20Avocado%20%2812164240233%29.jpg?width=800"
+ },
+ {
+  "file": "06_ripe.jpg",
+  "title": "File:Aguacates Hass.jpg",
+  "expected": "ripe",
+  "note": "Hass batch",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aguacates%20Hass.jpg?width=800"
+ },
+ {
+  "file": "07_ripe.jpg",
+  "title": "File:Авокадо Хасс 51,49.jpg",
+  "expected": "ripe",
+  "note": "Hass",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%B2%D0%BE%D0%BA%D0%B0%D0%B4%D0%BE%20%D0%A5%D0%B0%D1%81%D1%81%2051%2C49.jpg?width=800"
+ },
+ {
+  "file": "08_ripe.jpg",
+  "title": "File:Avocado-Hass-Kern.jpg",
+  "expected": "ripe",
+  "note": "Hass with pit",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado-Hass-Kern.jpg?width=800"
+ },
+ {
+  "file": "09_ripe.jpg",
+  "title": "File:Aguacate gigante comparado con aguacate normal (tipo Hass) – Giant avocado compared to normal avocado (Hass type).jpg",
+  "expected": "ripe",
+  "note": "giant + normal Hass",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aguacate%20gigante%20comparado%20con%20aguacate%20normal%20%28tipo%20Hass%29%20%E2%80%93%20Giant%20avocado%20compared%20to%20normal%20avocado%20%28Hass%20type%29.jpg?width=800"
+ },
+ {
+  "file": "10_ripe.jpg",
+  "title": "File:Ripe Avocado Pear.jpg",
+  "expected": "ripe",
+  "note": "ripe pear-shaped",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ripe%20Avocado%20Pear.jpg?width=800"
+ },
+ {
+  "file": "11_ripe.jpg",
+  "title": "File:Ripe avocado.jpg",
+  "expected": "ripe",
+  "note": "ripe",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ripe%20avocado.jpg?width=800"
+ },
+ {
+  "file": "12_ripe.jpg",
+  "title": "File:Ripe Avocado.jpg",
+  "expected": "ripe",
+  "note": "ripe",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ripe%20Avocado.jpg?width=800"
+ },
+ {
+  "file": "13_ripe.jpg",
+  "title": "File:A nice ripe avocado (Creative Commons Photo) (5157248883).jpg",
+  "expected": "ripe",
+  "note": "ripe",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20nice%20ripe%20avocado%20%28Creative%20Commons%20Photo%29%20%285157248883%29.jpg?width=800"
+ },
+ {
+  "file": "14_ripe.jpg",
+  "title": "File:Ripe Avocado (4286633501).jpg",
+  "expected": "ripe",
+  "note": "ripe",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ripe%20Avocado%20%284286633501%29.jpg?width=800"
+ },
+ {
+  "file": "15_ripe.jpg",
+  "title": "File:Ripe Avocado (4286634447).jpg",
+  "expected": "ripe",
+  "note": "ripe",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ripe%20Avocado%20%284286634447%29.jpg?width=800"
+ },
+ {
+  "file": "16_ripe.jpg",
+  "title": "File:RipeQuoinAvocado.jpg",
+  "expected": "ripe",
+  "note": "ripe",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RipeQuoinAvocado.jpg?width=800"
+ },
+ {
+  "file": "17_ripe.jpg",
+  "title": "File:A child cutting a ripe Avocado.jpg",
+  "expected": "ripe",
+  "note": "ripe being cut",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20child%20cutting%20a%20ripe%20Avocado.jpg?width=800"
+ },
+ {
+  "file": "18_ripe.jpg",
+  "title": "File:A child holding a ripe ovacado.jpg",
+  "expected": "ripe",
+  "note": "ripe held",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20child%20holding%20a%20ripe%20ovacado.jpg?width=800"
+ },
+ {
+  "file": "19_ripe.jpg",
+  "title": "File:Ripe Avocado at Barkin Dogo Market, Kaduna North 01.jpg",
+  "expected": "ripe",
+  "note": "market ripe",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ripe%20Avocado%20at%20Barkin%20Dogo%20Market%2C%20Kaduna%20North%2001.jpg?width=800"
+ },
+ {
+  "file": "20_ripe.jpg",
+  "title": "File:Ripe Avocado at Barkin Dogo Market, Kaduna North 02.jpg",
+  "expected": "ripe",
+  "note": "market ripe",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ripe%20Avocado%20at%20Barkin%20Dogo%20Market%2C%20Kaduna%20North%2002.jpg?width=800"
+ },
+ {
+  "file": "21_ripe.jpg",
+  "title": "File:Ripe Avocado at Barkin Dogo Market, Kaduna North 03.jpg",
+  "expected": "ripe",
+  "note": "market ripe",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ripe%20Avocado%20at%20Barkin%20Dogo%20Market%2C%20Kaduna%20North%2003.jpg?width=800"
+ },
+ {
+  "file": "22_ripe.jpg",
+  "title": "File:Avocado at Bakin Dogo market Kaduna 01.jpg",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20at%20Bakin%20Dogo%20market%20Kaduna%2001.jpg?width=800"
+ },
+ {
+  "file": "23_ripe.jpg",
+  "title": "File:Avocado at Bakin Dogo market Kaduna 02.jpg",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20at%20Bakin%20Dogo%20market%20Kaduna%2002.jpg?width=800"
+ },
+ {
+  "file": "24_ripe.jpg",
+  "title": "File:Avocado at Bakin Dogo market Kaduna 03.jpg",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20at%20Bakin%20Dogo%20market%20Kaduna%2003.jpg?width=800"
+ },
+ {
+  "file": "25_ripe.jpg",
+  "title": "File:Avocado at Bakin Dogo market Kaduna 04.jpg",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20at%20Bakin%20Dogo%20market%20Kaduna%2004.jpg?width=800"
+ },
+ {
+  "file": "26_ripe.jpg",
+  "title": "File:Avocado at Bakin Dogo market Kaduna 05.jpg",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20at%20Bakin%20Dogo%20market%20Kaduna%2005.jpg?width=800"
+ },
+ {
+  "file": "27_ripe.jpg",
+  "title": "File:Avocado at Bakin Dogo market Kaduna 06.jpg",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20at%20Bakin%20Dogo%20market%20Kaduna%2006.jpg?width=800"
+ },
+ {
+  "file": "28_ripe.jpg",
+  "title": "File:Avocado fruit at monday market.jpg",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20fruit%20at%20monday%20market.jpg?width=800"
+ },
+ {
+  "file": "29_ripe.jpg",
+  "title": "File:Freshly Harvested Avocado Pears For Sale At A Local Market.jpg",
+  "expected": "ripe",
+  "note": "harvest",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freshly%20Harvested%20Avocado%20Pears%20For%20Sale%20At%20A%20Local%20Market.jpg?width=800"
+ },
+ {
+  "file": "30_ripe.jpg",
+  "title": "File:Avocado fruits on sale at the Monday Market in Kakuri, Kaduna 01.jpg",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20fruits%20on%20sale%20at%20the%20Monday%20Market%20in%20Kakuri%2C%20Kaduna%2001.jpg?width=800"
+ },
+ {
+  "file": "31_ripe.jpg",
+  "title": "File:Avocado in Kota Kinabalu, Sabah.JPG",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20in%20Kota%20Kinabalu%2C%20Sabah.JPG?width=800"
+ },
+ {
+  "file": "32_ripe.jpg",
+  "title": "File:Avocado sold at a local market in Kota Kinabalu, Sabah.JPG",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20sold%20at%20a%20local%20market%20in%20Kota%20Kinabalu%2C%20Sabah.JPG?width=800"
+ },
+ {
+  "file": "33_ripe.jpg",
+  "title": "File:Avocado in food market.jpg",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20in%20food%20market.jpg?width=800"
+ },
+ {
+  "file": "34_ripe.jpg",
+  "title": "File:Avocado in open food market.jpg",
+  "expected": "ripe",
+  "note": "market",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20in%20open%20food%20market.jpg?width=800"
+ },
+ {
+  "file": "35_unripe.jpg",
+  "title": "File:Persea americana fruit 2.JPG",
+  "expected": "unripe",
+  "note": "green on tree",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Persea%20americana%20fruit%202.JPG?width=800"
+ },
+ {
+  "file": "36_unripe.jpg",
+  "title": "File:Ugandan avocado fruit on the tree 1.jpg",
+  "expected": "unripe",
+  "note": "green on tree",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20avocado%20fruit%20on%20the%20tree%201.jpg?width=800"
+ },
+ {
+  "file": "37_unripe.jpg",
+  "title": "File:Ugandan avocado fruit on the tree 2.jpg",
+  "expected": "unripe",
+  "note": "green on tree",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20avocado%20fruit%20on%20the%20tree%202.jpg?width=800"
+ },
+ {
+  "file": "38_unripe.jpg",
+  "title": "File:Ugandan avocado fruit on the tree 4.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20avocado%20fruit%20on%20the%20tree%204.jpg?width=800"
+ },
+ {
+  "file": "39_unripe.jpg",
+  "title": "File:Ugandan avocado fruit on the tree 5.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20avocado%20fruit%20on%20the%20tree%205.jpg?width=800"
+ },
+ {
+  "file": "40_unripe.jpg",
+  "title": "File:Ugandan avocado fruit on the tree 6.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20avocado%20fruit%20on%20the%20tree%206.jpg?width=800"
+ },
+ {
+  "file": "41_unripe.jpg",
+  "title": "File:Ugandan avocado fruit on the tree 7.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20avocado%20fruit%20on%20the%20tree%207.jpg?width=800"
+ },
+ {
+  "file": "42_unripe.jpg",
+  "title": "File:Ugandan avocado fruit on the tree 8.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20avocado%20fruit%20on%20the%20tree%208.jpg?width=800"
+ },
+ {
+  "file": "43_unripe.jpg",
+  "title": "File:Ugandan avocado fruits on the tree 1.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20avocado%20fruits%20on%20the%20tree%201.jpg?width=800"
+ },
+ {
+  "file": "44_unripe.jpg",
+  "title": "File:Ugandan green 3 avocado fruits on the tree 1.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20green%203%20avocado%20fruits%20on%20the%20tree%201.jpg?width=800"
+ },
+ {
+  "file": "45_unripe.jpg",
+  "title": "File:Ugandan green avocado fruit on the Tree.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20green%20avocado%20fruit%20on%20the%20Tree.jpg?width=800"
+ },
+ {
+  "file": "46_unripe.jpg",
+  "title": "File:Ugandan green avocado fruits on the tree 2.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20green%20avocado%20fruits%20on%20the%20tree%202.jpg?width=800"
+ },
+ {
+  "file": "47_unripe.jpg",
+  "title": "File:Ugandan green avocado fruits on the tree 4.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20green%20avocado%20fruits%20on%20the%20tree%204.jpg?width=800"
+ },
+ {
+  "file": "48_unripe.jpg",
+  "title": "File:Ugandan avocado in green and purple 1.jpg",
+  "expected": "unripe",
+  "note": "green/purple",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20avocado%20in%20green%20and%20purple%201.jpg?width=800"
+ },
+ {
+  "file": "49_unripe.jpg",
+  "title": "File:Ugandan avocado in green and purple.jpg",
+  "expected": "unripe",
+  "note": "green/purple",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ugandan%20avocado%20in%20green%20and%20purple.jpg?width=800"
+ },
+ {
+  "file": "50_unripe.jpg",
+  "title": "File:Avocado On Tree.jpg",
+  "expected": "unripe",
+  "note": "on tree",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20On%20Tree.jpg?width=800"
+ },
+ {
+  "file": "51_unripe.jpg",
+  "title": "File:Avocado Tree 3.jpg",
+  "expected": "unripe",
+  "note": "tree with fruit",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20Tree%203.jpg?width=800"
+ },
+ {
+  "file": "52_unripe.jpg",
+  "title": "File:Avocado Tree in Uganda.jpg",
+  "expected": "unripe",
+  "note": "tree",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20Tree%20in%20Uganda.jpg?width=800"
+ },
+ {
+  "file": "53_unripe.jpg",
+  "title": "File:Avocado fruit persea americana.jpg",
+  "expected": "unripe",
+  "note": "green fruit",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20fruit%20persea%20americana.jpg?width=800"
+ },
+ {
+  "file": "54_unripe.jpg",
+  "title": "File:Avocado Maltrateco.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20Maltrateco.jpg?width=800"
+ },
+ {
+  "file": "55_unripe.jpg",
+  "title": "File:Avacado.jpg",
+  "expected": "unripe",
+  "note": "green avocado",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avacado.jpg?width=800"
+ },
+ {
+  "file": "56_unripe.jpg",
+  "title": "File:Avocado (2514358075).jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20%282514358075%29.jpg?width=800"
+ },
+ {
+  "file": "57_unripe.jpg",
+  "title": "File:Avocado IMGP1082.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20IMGP1082.jpg?width=800"
+ },
+ {
+  "file": "58_unripe.jpg",
+  "title": "File:Avocado IMGP1128.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20IMGP1128.jpg?width=800"
+ },
+ {
+  "file": "59_unripe.jpg",
+  "title": "File:Avocado11.jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado11.jpg?width=800"
+ },
+ {
+  "file": "60_unripe.jpg",
+  "title": "File:Avocado-Fruit 42883-480x360 (4791300885).jpg",
+  "expected": "unripe",
+  "note": "green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado-Fruit%2042883-480x360%20%284791300885%29.jpg?width=800"
+ },
+ {
+  "file": "61_unripe.jpg",
+  "title": "File:Alpukat mentega Persea americana var. guatemalensis.jpg",
+  "expected": "unripe",
+  "note": "green butter avocado",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alpukat%20mentega%20Persea%20americana%20var.%20guatemalensis.jpg?width=800"
+ },
+ {
+  "file": "62_unripe.jpg",
+  "title": "File:AVOCADO GRAFTED.jpg",
+  "expected": "unripe",
+  "note": "grafted green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AVOCADO%20GRAFTED.jpg?width=800"
+ },
+ {
+  "file": "63_unripe.jpg",
+  "title": "File:Avocado Bowl Green.jpg",
+  "expected": "unripe",
+  "note": "green in bowl",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado%20Bowl%20Green.jpg?width=800"
+ },
+ {
+  "file": "64_overripe.jpg",
+  "title": "File:Abacate em fundo preto.jpg",
+  "expected": "overripe",
+  "note": "black background dark",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abacate%20em%20fundo%20preto.jpg?width=800"
+ },
+ {
+  "file": "65_ripe.jpg",
+  "title": "File:Avocado-in-bowl.jpg",
+  "expected": "ripe",
+  "note": "in bowl",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avocado-in-bowl.jpg?width=800"
+ },
+ {
+  "file": "66_ripe.jpg",
+  "title": "File:Halved avocado without pit.jpg",
+  "expected": "ripe",
+  "note": "halved",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Halved%20avocado%20without%20pit.jpg?width=800"
+ },
+ {
+  "file": "67_unripe.jpg",
+  "title": "File:Secretary Perdue meet CA Avocado Comm at Rancho Guejito Avocado Farm (20190715-OSEC-LSC-0909).jpg",
+  "expected": "unripe",
+  "note": "farm green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20Perdue%20meet%20CA%20Avocado%20Comm%20at%20Rancho%20Guejito%20Avocado%20Farm%20%2820190715-OSEC-LSC-0909%29.jpg?width=800"
+ },
+ {
+  "file": "68_unripe.jpg",
+  "title": "File:Secretary Perdue meet CA Avocado Comm at Rancho Guejito Avocado Farm (20190715-OSEC-LSC-1084).jpg",
+  "expected": "unripe",
+  "note": "farm green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20Perdue%20meet%20CA%20Avocado%20Comm%20at%20Rancho%20Guejito%20Avocado%20Farm%20%2820190715-OSEC-LSC-1084%29.jpg?width=800"
+ },
+ {
+  "file": "69_unripe.jpg",
+  "title": "File:Flatbed Farm - 7.3.21 - Sarah Stierch 06.jpg",
+  "expected": "unripe",
+  "note": "farm",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flatbed%20Farm%20-%207.3.21%20-%20Sarah%20Stierch%2006.jpg?width=800"
+ },
+ {
+  "file": "70_unripe.jpg",
+  "title": "File:2625Avocados of the Philippines fruits and seeds 22.jpg",
+  "expected": "unripe",
+  "note": "philippines green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2625Avocados%20of%20the%20Philippines%20fruits%20and%20seeds%2022.jpg?width=800"
+ },
+ {
+  "file": "71_unripe.jpg",
+  "title": "File:Day 051 - Photo365 - Fresh (15973465233).jpg",
+  "expected": "unripe",
+  "note": "fresh green",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Day%20051%20-%20Photo365%20-%20Fresh%20%2815973465233%29.jpg?width=800"
+ }
+]

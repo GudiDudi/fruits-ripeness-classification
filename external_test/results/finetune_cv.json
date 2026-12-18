@@ -1,0 +1,254 @@
+{
+  "split": "5-fold stratified CV over 64 unambiguous external photos",
+  "train_per_fold": 48,
+  "val_per_fold": 16,
+  "epochs": 15,
+  "early_stopping_patience": 3,
+  "learning_rate": 1e-05,
+  "unfrozen_layers": 30,
+  "class_weights": true,
+  "before": {
+    "name": "before",
+    "n": 64,
+    "accuracy": 0.5,
+    "macro_f1": 0.4167,
+    "confusion_matrix": [
+      [
+        21,
+        19,
+        0
+      ],
+      [
+        7,
+        10,
+        1
+      ],
+      [
+        4,
+        1,
+        1
+      ]
+    ],
+    "per_class": {
+      "unripe": {
+        "n": 40,
+        "recall": 0.525,
+        "precision": 0.6562
+      },
+      "ripe": {
+        "n": 18,
+        "recall": 0.5556,
+        "precision": 0.3333
+      },
+      "overripe": {
+        "n": 6,
+        "recall": 0.1667,
+        "precision": 0.5
+      }
+    }
+  },
+  "after": {
+    "name": "after",
+    "n": 64,
+    "accuracy": 0.6094,
+    "macro_f1": 0.5191,
+    "confusion_matrix": [
+      [
+        25,
+        13,
+        2
+      ],
+      [
+        3,
+        12,
+        3
+      ],
+      [
+        3,
+        1,
+        2
+      ]
+    ],
+    "per_class": {
+      "unripe": {
+        "n": 40,
+        "recall": 0.625,
+        "precision": 0.8065
+      },
+      "ripe": {
+        "n": 18,
+        "recall": 0.6667,
+        "precision": 0.4615
+      },
+      "overripe": {
+        "n": 6,
+        "recall": 0.3333,
+        "precision": 0.2857
+      }
+    }
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "val_n": 13,
+      "acc_before": 0.6923,
+      "acc_after": 0.6923
+    },
+    {
+      "fold": 1,
+      "val_n": 13,
+      "acc_before": 0.2308,
+      "acc_after": 0.3077
+    },
+    {
+      "fold": 2,
+      "val_n": 13,
+      "acc_before": 0.5385,
+      "acc_after": 0.7692
+    },
+    {
+      "fold": 3,
+      "val_n": 13,
+      "acc_before": 0.4615,
+      "acc_after": 0.5385
+    },
+    {
+      "fold": 4,
+      "val_n": 12,
+      "acc_before": 0.5833,
+      "acc_after": 0.75
+    }
+  ],
+  "predictions_before": {
+    "00_ripe.jpg": "ripe",
+    "01_ripe.jpg": "unripe",
+    "02_ripe.jpg": "unripe",
+    "03_ripe.jpg": "ripe",
+    "04_ripe.jpg": "ripe",
+    "05_ripe.jpg": "overripe",
+    "06_ripe.jpg": "ripe",
+    "07_ripe.jpg": "ripe",
+    "08_ripe.jpg": "unripe",
+    "09_ripe.jpg": "ripe",
+    "10_ripe.jpg": "unripe",
+    "11_ripe.jpg": "unripe",
+    "12_ripe.jpg": "ripe",
+    "13_ripe.jpg": "unripe",
+    "14_ripe.jpg": "ripe",
+    "15_ripe.jpg": "overripe",
+    "16_ripe.jpg": "ripe",
+    "17_ripe.jpg": "ripe",
+    "18_ripe.jpg": "ripe",
+    "19_ripe.jpg": "unripe",
+    "20_ripe.jpg": "unripe",
+    "21_ripe.jpg": "unripe",
+    "22_ripe.jpg": "ripe",
+    "23_ripe.jpg": "unripe",
+    "24_ripe.jpg": "ripe",
+    "25_ripe.jpg": "ripe",
+    "26_ripe.jpg": "unripe",
+    "27_ripe.jpg": "ripe",
+    "28_ripe.jpg": "unripe",
+    "29_ripe.jpg": "unripe",
+    "30_ripe.jpg": "unripe",
+    "35_unripe.jpg": "ripe",
+    "36_unripe.jpg": "ripe",
+    "37_unripe.jpg": "unripe",
+    "38_unripe.jpg": "unripe",
+    "39_unripe.jpg": "unripe",
+    "40_unripe.jpg": "unripe",
+    "41_unripe.jpg": "unripe",
+    "42_unripe.jpg": "unripe",
+    "43_unripe.jpg": "unripe",
+    "44_unripe.jpg": "ripe",
+    "45_unripe.jpg": "unripe",
+    "46_unripe.jpg": "ripe",
+    "47_unripe.jpg": "ripe",
+    "48_unripe.jpg": "unripe",
+    "49_unripe.jpg": "ripe",
+    "50_unripe.jpg": "ripe",
+    "53_unripe.jpg": "unripe",
+    "54_unripe.jpg": "unripe",
+    "55_unripe.jpg": "ripe",
+    "56_unripe.jpg": "ripe",
+    "57_unripe.jpg": "unripe",
+    "58_unripe.jpg": "ripe",
+    "59_unripe.jpg": "unripe",
+    "60_unripe.jpg": "ripe",
+    "61_unripe.jpg": "unripe",
+    "62_unripe.jpg": "unripe",
+    "63_unripe.jpg": "unripe",
+    "64_overripe.jpg": "ripe",
+    "65_ripe.jpg": "ripe",
+    "66_ripe.jpg": "unripe",
+    "68_unripe.jpg": "ripe",
+    "69_unripe.jpg": "ripe",
+    "71_unripe.jpg": "unripe"
+  },
+  "predictions_after": {
+    "00_ripe.jpg": "ripe",
+    "01_ripe.jpg": "unripe",
+    "02_ripe.jpg": "unripe",
+    "03_ripe.jpg": "ripe",
+    "04_ripe.jpg": "ripe",
+    "05_ripe.jpg": "overripe",
+    "06_ripe.jpg": "ripe",
+    "07_ripe.jpg": "ripe",
+    "08_ripe.jpg": "unripe",
+    "09_ripe.jpg": "ripe",
+    "10_ripe.jpg": "unripe",
+    "11_ripe.jpg": "overripe",
+    "12_ripe.jpg": "ripe",
+    "13_ripe.jpg": "overripe",
+    "14_ripe.jpg": "ripe",
+    "15_ripe.jpg": "overripe",
+    "16_ripe.jpg": "ripe",
+    "17_ripe.jpg": "ripe",
+    "18_ripe.jpg": "ripe",
+    "19_ripe.jpg": "unripe",
+    "20_ripe.jpg": "unripe",
+    "21_ripe.jpg": "unripe",
+    "22_ripe.jpg": "unripe",
+    "23_ripe.jpg": "unripe",
+    "24_ripe.jpg": "ripe",
+    "25_ripe.jpg": "unripe",
+    "26_ripe.jpg": "unripe",
+    "27_ripe.jpg": "ripe",
+    "28_ripe.jpg": "unripe",
+    "29_ripe.jpg": "unripe",
+    "30_ripe.jpg": "unripe",
+    "35_unripe.jpg": "ripe",
+    "36_unripe.jpg": "ripe",
+    "37_unripe.jpg": "unripe",
+    "38_unripe.jpg": "unripe",
+    "39_unripe.jpg": "unripe",
+    "40_unripe.jpg": "unripe",
+    "41_unripe.jpg": "unripe",
+    "42_unripe.jpg": "unripe",
+    "43_unripe.jpg": "unripe",
+    "44_unripe.jpg": "overripe",
+    "45_unripe.jpg": "unripe",
+    "46_unripe.jpg": "ripe",
+    "47_unripe.jpg": "unripe",
+    "48_unripe.jpg": "unripe",
+    "49_unripe.jpg": "unripe",
+    "50_unripe.jpg": "ripe",
+    "53_unripe.jpg": "unripe",
+    "54_unripe.jpg": "overripe",
+    "55_unripe.jpg": "ripe",
+    "56_unripe.jpg": "ripe",
+    "57_unripe.jpg": "unripe",
+    "58_unripe.jpg": "ripe",
+    "59_unripe.jpg": "overripe",
+    "60_unripe.jpg": "ripe",
+    "61_unripe.jpg": "ripe",
+    "62_unripe.jpg": "unripe",
+    "63_unripe.jpg": "ripe",
+    "64_overripe.jpg": "ripe",
+    "65_ripe.jpg": "ripe",
+    "66_ripe.jpg": "unripe",
+    "68_unripe.jpg": "unripe",
+    "69_unripe.jpg": "ripe",
+    "71_unripe.jpg": "unripe"
+  }
+}
