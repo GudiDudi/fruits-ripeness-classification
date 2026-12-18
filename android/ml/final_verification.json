@@ -1,0 +1,356 @@
+{
+  "threshold": 0.27,
+  "models": {
+    "gate": "avocado_gate.tflite",
+    "ripeness": "avocado_ripeness.tflite"
+  },
+  "ripeness_test": {
+    "n": 1017,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+      [
+        231,
+        0,
+        0
+      ],
+      [
+        0,
+        309,
+        0
+      ],
+      [
+        0,
+        0,
+        477
+      ]
+    ],
+    "classes": [
+      "unripe",
+      "ripe",
+      "overripe"
+    ],
+    "mean_confidence": 0.995652437210083
+  },
+  "gate": {
+    "avocado_test": {
+      "n": 1017,
+      "mean_p_avocado": 0.9272125490090372,
+      "median_p_avocado": 0.9787035584449768,
+      "share_p_avocado_ge_threshold": 0.9980334316617503,
+      "percentiles_p_avocado": {
+        "1": 0.4289262938499451,
+        "5": 0.6733030915260315,
+        "50": 0.9787035584449768,
+        "95": 0.9991961359977722,
+        "99": 0.9998359155654907
+      },
+      "recall": 0.9980334316617503
+    },
+    "other_fruits_test": {
+      "n": 2753,
+      "mean_p_avocado": 0.05442885698813815,
+      "median_p_avocado": 0.00824420340359211,
+      "share_p_avocado_ge_threshold": 0.06429349800217944,
+      "percentiles_p_avocado": {
+        "1": 6.619552848860622e-05,
+        "5": 0.00023537335218861699,
+        "50": 0.00824420340359211,
+        "95": 0.3171911656856539,
+        "99": 0.6353111124038698
+      },
+      "rejected_share": 0.9357065019978206,
+      "false_accept_rate": 0.06429349800217944
+    },
+    "imagenette_val": {
+      "n": 3925,
+      "mean_p_avocado": 0.09085349540210291,
+      "median_p_avocado": 0.014968880452215672,
+      "share_p_avocado_ge_threshold": 0.10598726114649681,
+      "percentiles_p_avocado": {
+        "1": 5.007445899536833e-05,
+        "5": 0.0002655314689036459,
+        "50": 0.014968880452215672,
+        "95": 0.5278357863426201,
+        "99": 0.8519115424156176
+      },
+      "rejected_share": 0.8940127388535032,
+      "false_accept_rate": 0.10598726114649681
+    },
+    "synthetic_unseen": {
+      "n": 200,
+      "mean_p_avocado": 0.06630184745285078,
+      "median_p_avocado": 0.027424638159573078,
+      "share_p_avocado_ge_threshold": 0.05,
+      "percentiles_p_avocado": {
+        "1": 0.00044772361405193806,
+        "5": 0.0010057199979200961,
+        "50": 0.027424638159573078,
+        "95": 0.2613661527633665,
+        "99": 0.7440163481235503
+      },
+      "rejected_share": 0.95,
+      "false_accept_rate": 0.05
+    }
+  },
+  "pipeline_on_avocado_test": {
+    "n": 1017,
+    "gate_passed": 1015,
+    "gate_rejected_as_not_avocado": 2,
+    "gate_pass_rate": 0.9980334316617503,
+    "correct_stage_given_passed": 1.0,
+    "end_to_end_correct_rate": 0.9980334316617503
+  },
+  "pipeline_on_negatives": {
+    "n": 6878,
+    "rejected_as_not_avocado": 6275,
+    "rejection_rate": 0.9123291654550741,
+    "false_accepts": 603,
+    "false_accept_rate": 0.08767083454492584,
+    "false_accepts_by_group": {
+      "other_fruits_test": 177,
+      "imagenette_val": 416,
+      "synthetic_unseen": 10
+    },
+    "false_accepted_stage_examples": [
+      "unripe",
+      "unripe",
+      "ripe",
+      "ripe",
+      "unripe",
+      "unripe",
+      "unripe",
+      "unripe",
+      "unripe",
+      "ripe",
+      "ripe",
+      "unripe",
+      "unripe",
+      "ripe",
+      "unripe",
+      "ripe",
+      "ripe",
+      "ripe",
+      "ripe",
+      "ripe",
+      "unripe",
+      "unripe",
+      "ripe",
+      "ripe",
+      "ripe",
+      "ripe",
+      "unripe",
+      "ripe",
+      "unripe",
+      "ripe",
+      "ripe",
+      "unripe",
+      "unripe",
+      "ripe",
+      "ripe",
+      "unripe",
+      "ripe",
+      "unripe",
+      "unripe",
+      "ripe",
+      "ripe",
+      "ripe",
+      "ripe",
+      "unripe",
+      "unripe",
+      "unripe",
+      "ripe",
+      "ripe",
+      "ripe",
+      "unripe"
+    ]
+  },
+  "pipeline_combined": {
+    "n": 7895,
+    "correct": 7290,
+    "accuracy": 0.9233692210259657
+  },
+  "robustness": {
+    "rotate_15": {
+      "n": 400,
+      "gate_pass_rate": 1.0,
+      "ripeness_accuracy_given_passed": 0.9875,
+      "end_to_end_correct_rate": 0.9875
+    },
+    "rotate_-15": {
+      "n": 400,
+      "gate_pass_rate": 1.0,
+      "ripeness_accuracy_given_passed": 0.9925,
+      "end_to_end_correct_rate": 0.9925
+    },
+    "blur": {
+      "n": 400,
+      "gate_pass_rate": 1.0,
+      "ripeness_accuracy_given_passed": 0.6225,
+      "end_to_end_correct_rate": 0.6225
+    },
+    "dark": {
+      "n": 400,
+      "gate_pass_rate": 1.0,
+      "ripeness_accuracy_given_passed": 0.9975,
+      "end_to_end_correct_rate": 0.9975
+    },
+    "bright": {
+      "n": 400,
+      "gate_pass_rate": 0.96,
+      "ripeness_accuracy_given_passed": 1.0,
+      "end_to_end_correct_rate": 0.96
+    },
+    "low_contrast": {
+      "n": 400,
+      "gate_pass_rate": 1.0,
+      "ripeness_accuracy_given_passed": 0.9275,
+      "end_to_end_correct_rate": 0.9275
+    },
+    "jpeg_q20": {
+      "n": 400,
+      "gate_pass_rate": 1.0,
+      "ripeness_accuracy_given_passed": 0.99,
+      "end_to_end_correct_rate": 0.99
+    },
+    "low_res_48": {
+      "n": 400,
+      "gate_pass_rate": 0.995,
+      "ripeness_accuracy_given_passed": 0.5025125628140703,
+      "end_to_end_correct_rate": 0.5
+    },
+    "grayscale": {
+      "n": 400,
+      "gate_pass_rate": 1.0,
+      "ripeness_accuracy_given_passed": 0.9975,
+      "end_to_end_correct_rate": 0.9975
+    },
+    "crop_70": {
+      "n": 400,
+      "gate_pass_rate": 0.955,
+      "ripeness_accuracy_given_passed": 0.8926701570680629,
+      "end_to_end_correct_rate": 0.8525
+    }
+  },
+  "new_examples_unseen_composites": {
+    "avocado_composites": {
+      "n": 200,
+      "gate_pass_rate": 0.935,
+      "stage_accuracy_given_passed": 0.8716577540106952,
+      "end_to_end_correct_rate": 0.815,
+      "mean_p_avocado": 0.8172149005066603
+    },
+    "other_fruit_composites": {
+      "n": 200,
+      "rejected_share": 0.765,
+      "mean_p_avocado": 0.20313644968038716
+    },
+    "note": "cutouts of Test images pasted on ImageNette val photos (backgrounds never used in training)"
+  },
+  "timing_pc_ms": {
+    "gate_inference": {
+      "n": 150,
+      "mean_ms": 3.91,
+      "median_ms": 3.83,
+      "p95_ms": 4.51,
+      "min_ms": 3.33,
+      "max_ms": 5.96
+    },
+    "ripeness_inference": {
+      "n": 150,
+      "mean_ms": 5.12,
+      "median_ms": 4.97,
+      "p95_ms": 6.15,
+      "min_ms": 4.61,
+      "max_ms": 7.56
+    },
+    "full_pipeline_avocado_image": {
+      "n": 120,
+      "mean_ms": 9.36,
+      "median_ms": 9.31,
+      "p95_ms": 10.23,
+      "min_ms": 8.48,
+      "max_ms": 10.94
+    },
+    "preprocess_gate": {
+      "n": 240,
+      "mean_ms": 0.44,
+      "median_ms": 0.44,
+      "p95_ms": 0.46,
+      "min_ms": 0.43,
+      "max_ms": 0.51
+    },
+    "preprocess_ripeness": {
+      "n": 240,
+      "mean_ms": 0.73,
+      "median_ms": 0.73,
+      "p95_ms": 0.75,
+      "min_ms": 0.72,
+      "max_ms": 0.84
+    },
+    "note": "TFLite Python interpreter, 4 threads, XNNPACK — same options as the app. PC timings, not a phone."
+  },
+  "weird_inputs": {
+    "grayscale_L": {
+      "ok": true,
+      "avocado": true,
+      "stage": "overripe",
+      "p_avocado": 0.993
+    },
+    "rgba_png": {
+      "ok": true,
+      "avocado": true,
+      "stage": "overripe",
+      "p_avocado": 0.9965
+    },
+    "cmyk_jpeg": {
+      "ok": true,
+      "avocado": true,
+      "stage": "overripe",
+      "p_avocado": 0.9965
+    },
+    "tiny_16x16": {
+      "ok": true,
+      "avocado": false,
+      "stage": null,
+      "p_avocado": 0.1545
+    },
+    "wide_1200x300": {
+      "ok": true,
+      "avocado": true,
+      "stage": "overripe",
+      "p_avocado": 0.3809
+    },
+    "huge_6000x4000": {
+      "ok": true,
+      "avocado": true,
+      "stage": "overripe",
+      "p_avocado": 0.9973
+    },
+    "text_file": {
+      "ok": true,
+      "error_type": "UnidentifiedImageError"
+    },
+    "empty_file": {
+      "ok": true,
+      "error_type": "UnidentifiedImageError"
+    },
+    "truncated_jpeg": {
+      "ok": true,
+      "error_type": "OSError"
+    }
+  },
+  "machine": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "cpu_count": 12,
+    "python": "3.14.6",
+    "tensorflow": "2.22.0",
+    "cpu": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz (6 ядер / 12 потоков)",
+    "ram_gb": 15.9,
+    "gpu": "NVIDIA GeForce GTX 1050 (в обучении не использовалась, TensorFlow работал на CPU)",
+    "os": "Windows 10 Pro 10.0.19045 (AMD64)",
+    "android_emulator": "недоступен: HypervisorPlatform/Hyper-V отключены, аппаратная виртуализация (VT-x) в прошивке недоступна, программная эмуляция (TCG) не загружается",
+    "note": "Замеры времени выполнены на этом ПК через TFLite-интерпретатор (4 потока, XNNPACK) — те же опции, что и в приложении. Время на реальном телефоне не измерялось."
+  }
+}

@@ -1,7 +1,6 @@
 package com.kmbo.avocado.ui
 
 import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -23,6 +22,7 @@ import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.CameraAlt
 import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material.icons.rounded.PhotoLibrary
+import androidx.compose.material.icons.rounded.SearchOff
 import androidx.compose.material.icons.rounded.WarningAmber
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -37,14 +37,16 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
+import com.kmbo.avocado.ml.AvocadoGate
+import com.kmbo.avocado.model.AnalysisResult
 import com.kmbo.avocado.model.Prediction
 import com.kmbo.avocado.model.Ripeness
+import com.kmbo.avocado.ui.components.Bullets
 import com.kmbo.avocado.ui.components.ConfidenceBar
 import com.kmbo.avocado.ui.components.SoftCard
 import com.kmbo.avocado.ui.components.StageDot
@@ -53,6 +55,7 @@ import com.kmbo.avocado.ui.theme.Leaf
 import com.kmbo.avocado.ui.theme.Muted
 import com.kmbo.avocado.ui.theme.UnripeColor
 import com.kmbo.avocado.ui.theme.WarningColor
+import java.util.Locale
 import kotlin.math.roundToInt
 
 private const val LOW_CONFIDENCE = 0.60f
@@ -101,7 +104,7 @@ fun ResultScreen(
             if (image != null) {
                 AsyncImage(
                     model = image,
-                    contentDescription = "Фото авокадо",
+                    contentDescription = "Анализируемое фото",
                     contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxSize(),
                 )
@@ -112,7 +115,19 @@ fun ResultScreen(
 
         when (state) {
             is AnalysisState.Processing -> ProcessingCard()
-            is AnalysisState.Success -> PredictionContent(state.prediction)
+            is AnalysisState.Success -> when (val result = state.result) {
+                is AnalysisResult.RipenessResult -> PredictionContent(
+                    prediction = result.prediction,
+                    avocadoProbability = result.avocadoProbability,
+                    elapsedMs = state.elapsedMs,
+                )
+
+                is AnalysisResult.NotAvocado -> NotAvocadoContent(
+                    avocadoProbability = result.avocadoProbability,
+                    elapsedMs = state.elapsedMs,
+                )
+            }
+
             is AnalysisState.Failure -> FailureCard(state.message)
             AnalysisState.Idle -> Unit
         }
@@ -160,7 +175,7 @@ private fun ProcessingCard() {
             Column {
                 Text("Анализируем фото", style = MaterialTheme.typography.titleMedium)
                 Text(
-                    "Нейросеть оценивает цвет и текстуру плода…",
+                    "Проверяем, что на фото авокадо, и оцениваем его спелость…",
                     style = MaterialTheme.typography.bodySmall,
                     color = Muted,
                 )
@@ -182,8 +197,91 @@ private fun FailureCard(message: String) {
     }
 }
 
+/** На фото не авокадо: показываем понятную ошибку и подсказки, как переснять. */
 @Composable
-private fun PredictionContent(prediction: Prediction) {
+private fun NotAvocadoContent(avocadoProbability: Float, elapsedMs: Long) {
+    SoftCard {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(
+                Modifier
+                    .size(52.dp)
+                    .clip(CircleShape)
+                    .background(MaterialTheme.colorScheme.error.copy(alpha = 0.12f)),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(
+                    Icons.Rounded.SearchOff,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.error,
+                    modifier = Modifier.size(28.dp),
+                )
+            }
+            Spacer(Modifier.width(14.dp))
+            Column(Modifier.weight(1f)) {
+                Text(
+                    "Похоже, это не авокадо",
+                    style = MaterialTheme.typography.titleLarge,
+                    color = MaterialTheme.colorScheme.error,
+                )
+                Text(
+                    "Нейросеть не нашла авокадо на фото",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = Muted,
+                )
+            }
+        }
+
+        Spacer(Modifier.height(14.dp))
+
+        Row(
+            Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(16.dp))
+                .background(WarningColor.copy(alpha = 0.10f))
+                .padding(12.dp),
+            verticalAlignment = Alignment.Top,
+        ) {
+            Icon(
+                Icons.Rounded.WarningAmber,
+                contentDescription = null,
+                tint = WarningColor,
+                modifier = Modifier.size(20.dp),
+            )
+            Spacer(Modifier.width(10.dp))
+            Text(
+                "Уверенность, что на фото авокадо, — всего ${(avocadoProbability * 100).roundToInt()}% " +
+                    "(порог ${(AvocadoGate.THRESHOLD * 100).roundToInt()}%). Стадия зрелости не определяется.",
+                style = MaterialTheme.typography.bodySmall,
+                color = WarningColor,
+            )
+        }
+
+        Spacer(Modifier.height(16.dp))
+
+        Text(
+            "Как снять, чтобы приложение узнало авокадо",
+            style = MaterialTheme.typography.titleMedium,
+            fontWeight = FontWeight.SemiBold,
+        )
+        Spacer(Modifier.height(8.dp))
+        Bullets(
+            "В кадре должен быть целый плод авокадо целиком.",
+            "Фотографируйте при дневном свете на однотонном фоне.",
+            "Не подойдут скриншоты, рисунки, упаковка без плода и сильно размытые снимки.",
+            "Если плод тёмный и сливается с фоном, положите его на светлую поверхность.",
+        )
+    }
+
+    Spacer(Modifier.height(12.dp))
+    Text(
+        formatFooter("На фото не авокадо", elapsedMs),
+        style = MaterialTheme.typography.bodySmall,
+        color = Muted,
+    )
+}
+
+@Composable
+private fun PredictionContent(prediction: Prediction, avocadoProbability: Float, elapsedMs: Long) {
     val color = ripenessColor(prediction.best)
     val percent = (prediction.confidence * 100).roundToInt()
 
@@ -245,7 +343,19 @@ private fun PredictionContent(prediction: Prediction) {
         style = MaterialTheme.typography.bodySmall,
         color = Muted,
     )
+    Spacer(Modifier.height(8.dp))
+    Text(
+        formatFooter(
+            "Это авокадо: ${(avocadoProbability * 100).roundToInt()}%",
+            elapsedMs,
+        ),
+        style = MaterialTheme.typography.bodySmall,
+        color = Muted,
+    )
 }
+
+private fun formatFooter(prefix: String, elapsedMs: Long): String =
+    String.format(Locale.forLanguageTag("ru"), "%s · анализ %.2f с", prefix, elapsedMs / 1000.0)
 
 @Composable
 private fun LowConfidenceNote() {
@@ -307,25 +417,6 @@ private fun AdviceCard(ripeness: Ripeness) {
                 "Мягкая мякоть подойдёт для гуакамоле или смузи.",
                 "Проверьте, нет ли тёмных и кислых участков.",
             )
-        }
-    }
-}
-
-@Composable
-private fun Bullets(vararg items: String) {
-    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        items.forEach { item ->
-            Row(verticalAlignment = Alignment.Top) {
-                Box(
-                    Modifier
-                        .padding(top = 7.dp)
-                        .size(6.dp)
-                        .clip(CircleShape)
-                        .background(Leaf),
-                )
-                Spacer(Modifier.width(10.dp))
-                Text(item, style = MaterialTheme.typography.bodyMedium)
-            }
         }
     }
 }

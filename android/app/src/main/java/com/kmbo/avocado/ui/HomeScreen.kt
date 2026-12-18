@@ -35,8 +35,12 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.kmbo.avocado.model.Nutrition
 import com.kmbo.avocado.model.Ripeness
 import com.kmbo.avocado.ui.components.AvocadoIllustration
+import com.kmbo.avocado.ui.components.Bullets
+import com.kmbo.avocado.ui.components.SoftCard
+import com.kmbo.avocado.ui.components.StatTile
 import com.kmbo.avocado.ui.components.StageDot
 import com.kmbo.avocado.ui.theme.Leaf
 import com.kmbo.avocado.ui.theme.LeafLight
@@ -156,11 +160,55 @@ fun HomeScreen(
             Text("Выбрать из галереи", style = MaterialTheme.typography.labelLarge)
         }
 
-        Spacer(Modifier.height(20.dp))
+        Spacer(Modifier.height(28.dp))
 
         Text(
-            "Работает офлайн: фото не покидает устройство. Модель MobileNetV2 обучена " +
-                "на датасете Fruits-360, точность на тестовой выборке — 100% (1017 фото).",
+            "Пищевая ценность",
+            style = MaterialTheme.typography.titleMedium,
+            fontWeight = FontWeight.SemiBold,
+        )
+        Spacer(Modifier.height(12.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            StatTile(
+                value = Nutrition.KCAL_PER_100G.toString(),
+                caption = "ккал на 100 г",
+                modifier = Modifier.weight(1f),
+            )
+            StatTile(
+                value = Nutrition.WEIGHT_RANGE,
+                caption = "средний вес плода",
+                modifier = Modifier.weight(1f),
+            )
+            StatTile(
+                value = "≈ 200",
+                caption = "ккал в одном плоде",
+                modifier = Modifier.weight(1f),
+            )
+        }
+        Spacer(Modifier.height(12.dp))
+        SoftCard(contentPadding = 18) {
+            Text(
+                "Полезные факты",
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.SemiBold,
+            )
+            Spacer(Modifier.height(10.dp))
+            Bullets(*Nutrition.facts.toTypedArray())
+            Spacer(Modifier.height(10.dp))
+            Text(
+                "Данные на 100 г мякоти (USDA FoodData Central). " +
+                    "В одном среднем плоде ${Nutrition.KCAL_PER_FRUIT} съедобной части.",
+                style = MaterialTheme.typography.bodySmall,
+                color = Muted,
+            )
+        }
+
+        Spacer(Modifier.height(24.dp))
+
+        Text(
+            "Работает офлайн: фото не покидает устройство. Сначала нейросеть проверяет, " +
+                "что на фото именно авокадо, затем определяет стадию зрелости. " +
+                "Точность на тестовой выборке Fruits-360 — 100% (1017 фото).",
             style = MaterialTheme.typography.bodySmall,
             color = Muted,
         )

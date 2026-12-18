@@ -12,8 +12,8 @@ android {
         applicationId = "com.kmbo.avocado"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = 3
+        versionName = "1.2"
 
         ndk {
             // Только реальные телефоны: x86-сборки нужны лишь эмулятору.

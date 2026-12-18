@@ -1,0 +1,87 @@
+[
+  {
+    "split": "validation",
+    "avocado_images": 459,
+    "other_images": 1540,
+    "threshold": 0.305,
+    "avocado_recall": 0.9912854030501089,
+    "false_accept_rate": 0.05519480519480519,
+    "balanced_accuracy": 0.9680452989276518,
+    "mean_p_avocado_on_avocado": 0.9182854890823364,
+    "mean_p_avocado_on_other": 0.05512983724474907,
+    "p_avocado_other_percentiles": [
+      0.007745674345642328,
+      0.15229691565036774,
+      0.6241059303283691
+    ]
+  },
+  {
+    "split": "avocado test vs Fruits-360 other test",
+    "avocado_images": 1017,
+    "other_images": 2753,
+    "threshold": 0.305,
+    "avocado_recall": 0.9950835791543756,
+    "false_accept_rate": 0.048674173628768615,
+    "balanced_accuracy": 0.9732047027628035,
+    "mean_p_avocado_on_avocado": 0.911547064781189,
+    "mean_p_avocado_on_other": 0.049493785947561264,
+    "p_avocado_other_percentiles": [
+      0.006704703904688358,
+      0.13628065586090088,
+      0.6536923050880432
+    ]
+  },
+  {
+    "split": "avocado test vs ImageNette val",
+    "avocado_images": 1017,
+    "other_images": 200,
+    "threshold": 0.305,
+    "avocado_recall": 0.9950835791543756,
+    "false_accept_rate": 0.11,
+    "balanced_accuracy": 0.9425417895771878,
+    "mean_p_avocado_on_avocado": 0.911547064781189,
+    "mean_p_avocado_on_other": 0.08880387991666794,
+    "p_avocado_other_percentiles": [
+      0.011179708875715733,
+      0.3140943944454193,
+      0.9073674082756042
+    ]
+  },
+  {
+    "split": "avocado test vs synthetic patterns",
+    "avocado_images": 1017,
+    "other_images": 100,
+    "threshold": 0.305,
+    "avocado_recall": 0.9950835791543756,
+    "false_accept_rate": 0.04,
+    "balanced_accuracy": 0.9775417895771878,
+    "mean_p_avocado_on_avocado": 0.911547064781189,
+    "mean_p_avocado_on_other": 0.06656906008720398,
+    "p_avocado_other_percentiles": [
+      0.030475052073597908,
+      0.20264168083667755,
+      0.4072788655757904
+    ]
+  },
+  {
+    "split": "avocado test vs all negatives",
+    "avocado_images": 1017,
+    "other_images": 3053,
+    "threshold": 0.305,
+    "avocado_recall": 0.9950835791543756,
+    "false_accept_rate": 0.05240746806419915,
+    "balanced_accuracy": 0.9713380555450882,
+    "mean_p_avocado_on_avocado": 0.911547064781189,
+    "mean_p_avocado_on_other": 0.052628256380558014,
+    "p_avocado_other_percentiles": [
+      0.007450459990650415,
+      0.15510667860507965,
+      0.6728218197822571
+    ]
+  },
+  {
+    "chosen_threshold": 0.305,
+    "tflite_max_abs_diff_vs_keras": 0.005008835345506668,
+    "tflite_agreement": 1.0
+  }
+]

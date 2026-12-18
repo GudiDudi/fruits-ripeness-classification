@@ -13,7 +13,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -29,6 +31,7 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.kmbo.avocado.model.Ripeness
+import com.kmbo.avocado.ui.theme.Leaf
 import com.kmbo.avocado.ui.theme.Muted
 import com.kmbo.avocado.ui.theme.OverripeColor
 import com.kmbo.avocado.ui.theme.RipeColor
@@ -100,6 +103,52 @@ fun StageDot(modifier: Modifier = Modifier, ripeness: Ripeness) {
             .clip(CircleShape)
             .background(ripenessColor(ripeness)),
     )
+}
+
+/** Маркированный список: точка-листик слева, текст справа. */
+@Composable
+fun Bullets(vararg items: String, modifier: Modifier = Modifier) {
+    Column(modifier, verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        items.forEach { item ->
+            Row(verticalAlignment = Alignment.Top) {
+                Box(
+                    Modifier
+                        .padding(top = 7.dp)
+                        .size(6.dp)
+                        .clip(CircleShape)
+                        .background(Leaf),
+                )
+                Spacer(Modifier.width(10.dp))
+                Text(item, style = MaterialTheme.typography.bodyMedium)
+            }
+        }
+    }
+}
+
+/** Небольшая плитка «число + подпись» для справочных блоков. */
+@Composable
+fun StatTile(
+    value: String,
+    caption: String,
+    modifier: Modifier = Modifier,
+) {
+    Surface(
+        modifier = modifier,
+        shape = RoundedCornerShape(18.dp),
+        color = MaterialTheme.colorScheme.surface,
+        shadowElevation = 1.dp,
+    ) {
+        Column(Modifier.padding(horizontal = 12.dp, vertical = 12.dp)) {
+            Text(
+                value,
+                style = MaterialTheme.typography.titleLarge,
+                color = Leaf,
+                fontWeight = FontWeight.SemiBold,
+            )
+            Spacer(Modifier.height(2.dp))
+            Text(caption, style = MaterialTheme.typography.bodySmall, color = Muted)
+        }
+    }
 }
 
 @Composable
