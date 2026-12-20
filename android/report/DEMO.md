@@ -6,8 +6,6 @@
 |---|---|
 | Release-APK | `dist/avocado-ripeness-1.2.apk` (и в релизе v1.2) |
 | Debug-APK | `dist/avocado-ripeness-1.2-debug.apk` |
-| Итоговый отчёт PDF | `report/avocado-ripeness-report.pdf` |
-| Презентация PPTX | `report/avocado-ripeness-presentation.pptx` |
 | Макеты экранов (PNG) | `report/figures/screen_*.png`, `fig_ui_home_result.png`, `fig_ui_not_avocado.png` |
 | Графики и схемы | `report/figures/fig_*.png` |
 | Скрипты и метрики | `ml/`, `report/`, JSON-файлы в `ml/` |

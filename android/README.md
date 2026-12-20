@@ -136,10 +136,8 @@ Android-приложение для проекта [GudiDudi/fruits-ripeness-cla
 [`ml/final_verification.json`](ml/final_verification.json), [`ml/machine_info.json`](ml/machine_info.json),
 история обучения — [`ml/history_head.json`](ml/history_head.json), [`ml/history_gate.json`](ml/history_gate.json).
 
-## Отчёт и материалы
+## Материалы для демонстрации
 
-- 📄 Итоговый отчёт PDF: [`report/avocado-ripeness-report.pdf`](report/avocado-ripeness-report.pdf)
-- 📊 Презентация PPTX: [`report/avocado-ripeness-presentation.pptx`](report/avocado-ripeness-presentation.pptx)
 - 🎬 Сценарий демонстрации и материалы: [`report/DEMO.md`](report/DEMO.md)
 - 🖼️ Рисунки, графики и макеты экранов: [`report/figures/`](report/figures)
 - 🚀 Релиз v1.2: https://github.com/GudiDudi/fruits-ripeness-classification/releases/tag/v1.2
